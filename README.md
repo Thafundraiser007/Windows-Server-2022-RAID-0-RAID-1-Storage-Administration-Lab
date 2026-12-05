@@ -1,5 +1,6 @@
 # Windows Server 2022 RAID 0 & RAID 1 Storage Administration Lab
-<img width="516" height="208" alt="62-disk-map-mirror-both-members" src="https://github.com/user-attachments/assets/5e50db4c-db7a-4434-bbec-edb6f48ea89b" />
+<img width="516" height="208" alt="62-disk-map-mirror-both-members" src="https://github.com/user-attachments/assets/5e50db4c-db7a-4434-bbec-edb6f48ea89b" /><img width="544" height="202" alt="28-striped-volume-on-both-disks-healthy" src="https://github.com/user-attachments/assets/c018da79-e657-41a5-a9a0-9ab2935fa2f6" />
+
 
 Hands-on documentation of Windows software RAID (Dynamic Disks) on **Windows Server 2022** running in **VMware Workstation**: creating striped (RAID 0) and mirrored (RAID 1) volumes on two virtual disks, testing them with PowerShell, simulating a controlled disk disconnection, and reattaching the disk, including the Foreign Dynamic Disk import procedure.
 
