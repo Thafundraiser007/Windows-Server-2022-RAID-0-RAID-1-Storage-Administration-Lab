@@ -1,0 +1,25 @@
+# Virtual machine and disk files (never commit lab VM artefacts)
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.vmsn
+*.vmem
+*.nvram
+*.lck/
+*.lck
+vmware*.log
+
+# Archives and working copies
+*.zip
+original-screenshots/
+
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.bak
+.vscode/
+.idea/
